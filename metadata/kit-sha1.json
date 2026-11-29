@@ -3,7 +3,7 @@
         "next": "110010455dea42742800b83d31c98438e1c069ad"
     },
     "core-gl-kit": {
-        "next": "077ba0683d6997eb19e68faf29630f81182442ef"
+        "next": "7208fe3e5e922ec01fe71faa1e92b89b7995544d"
     },
     "core-hw-kit": {
         "next": "4cd73527f281d72f445b2959413d54074c23c309"
@@ -15,19 +15,19 @@
         "next": "38ce9d25510e871cd61512a1d1e1ad617abbca2b"
     },
     "desktop-kit": {
-        "next": "423e825251bcef857937ea1f6087f8311896e37c"
+        "next": "f9f77f3008d8a05bb50db07f64e5ff80154cb3af"
     },
     "dev-kit": {
-        "next": "19881acda2417b3dd5474847910c6fc7d9c51f6b"
+        "next": "b7b39824ff7ce40a394bb18a8025fc730b8ddd5f"
     },
     "editors-kit": {
-        "next": "47fb2cd9bdd69f12207d78b71b6a017d620d6db6"
+        "next": "a5c8f8fb3e73db07d78802fd10383e92b8f78bf5"
     },
     "games-kit": {
         "next": "7c5fd2e525a9f8eba4c1dbf84a1e143cbd116fb6"
     },
     "gnome-kit": {
-        "51-prime": "49906b49eaf72e1555fd86b2de2183ed1678914a"
+        "51-prime": "6ec69c9ea20ff49f6bc3be77197162dc1aea4bd2"
     },
     "haskell-kit": {
         "next": "f7e95c0217e16d1e570340304952a2b28fec9ffb"
@@ -54,7 +54,7 @@
         "next/1.26-prime": "092946b78b07fb961dbc97f68b94d064edf0a7c9"
     },
     "media-kit": {
-        "next": "c46b001577d891413903acd353ad323a122dfcc7"
+        "next": "07054f87c31802d6471c40fcfce964b5e3f583ff"
     },
     "ml-lang-kit": {
         "next": "fc676d2fe5fce44cc50f33f2a2b81375b1ed518d"
@@ -69,7 +69,7 @@
         "next": "7063af9baee034adb7b442861dfb880dcb70669d"
     },
     "python-modules-kit": {
-        "next": "25d4ab613ee0bd3b384377d1d68c3e966bd3b19d"
+        "next": "583a1b60cd9abdedc59881b6219f22ce06f24c1a"
     },
     "qt-kit": {
         "next-5.15.2-release": "68dc7cf1a6c69283909ae522a2e1127a0a3344b1"
