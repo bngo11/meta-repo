@@ -18,7 +18,7 @@
         "next": "423e825251bcef857937ea1f6087f8311896e37c"
     },
     "dev-kit": {
-        "next": "83f8971df5fa9689cfb57381b494c19cca0369c3"
+        "next": "19881acda2417b3dd5474847910c6fc7d9c51f6b"
     },
     "editors-kit": {
         "next": "47fb2cd9bdd69f12207d78b71b6a017d620d6db6"
@@ -69,7 +69,7 @@
         "next": "7063af9baee034adb7b442861dfb880dcb70669d"
     },
     "python-modules-kit": {
-        "next": "040d51ddf20dfbf8a5cb3f21789e655054b43e5a"
+        "next": "25d4ab613ee0bd3b384377d1d68c3e966bd3b19d"
     },
     "qt-kit": {
         "next-5.15.2-release": "68dc7cf1a6c69283909ae522a2e1127a0a3344b1"
