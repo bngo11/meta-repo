@@ -12,13 +12,13 @@
         "next": "da1a0e7b494053548e6f7e729faf3f83cc0c4bbb"
     },
     "core-server-kit": {
-        "next": "38ce9d25510e871cd61512a1d1e1ad617abbca2b"
+        "next": "4813ad2b5458ce2b45a43d59f2c2b8df1ae7278f"
     },
     "desktop-kit": {
         "next": "f9f77f3008d8a05bb50db07f64e5ff80154cb3af"
     },
     "dev-kit": {
-        "next": "b7b39824ff7ce40a394bb18a8025fc730b8ddd5f"
+        "next": "05de46f5eb5152ed67a1736acfc6a00831728ee0"
     },
     "editors-kit": {
         "next": "a5c8f8fb3e73db07d78802fd10383e92b8f78bf5"
@@ -54,7 +54,7 @@
         "next/1.26-prime": "092946b78b07fb961dbc97f68b94d064edf0a7c9"
     },
     "media-kit": {
-        "next": "07054f87c31802d6471c40fcfce964b5e3f583ff"
+        "next": "9a08b4b6e99c2feeb18397e8b1256166a25eb67d"
     },
     "ml-lang-kit": {
         "next": "fc676d2fe5fce44cc50f33f2a2b81375b1ed518d"
@@ -69,7 +69,7 @@
         "next": "7063af9baee034adb7b442861dfb880dcb70669d"
     },
     "python-modules-kit": {
-        "next": "583a1b60cd9abdedc59881b6219f22ce06f24c1a"
+        "next": "561ac1288c4463cd1d12f6d5604fbbc648dac1ae"
     },
     "qt-kit": {
         "next-5.15.2-release": "68dc7cf1a6c69283909ae522a2e1127a0a3344b1"
