@@ -1,39 +1,39 @@
 {
     "browser-kit": {
-        "next": "110010455dea42742800b83d31c98438e1c069ad"
+        "next": "a49693eb7e8f5d029f3853e9de4164784e8d0eba"
     },
     "core-gl-kit": {
-        "next": "7208fe3e5e922ec01fe71faa1e92b89b7995544d"
+        "next": "3601a9d2909cfde53d7e87becc3b65453cf4ac61"
     },
     "core-hw-kit": {
-        "next": "4cd73527f281d72f445b2959413d54074c23c309"
+        "next": "cdd6f4dda1802db7eca156229ccea98630791633"
     },
     "core-kit": {
-        "next": "da1a0e7b494053548e6f7e729faf3f83cc0c4bbb"
+        "next": "e1c45e404b6683b8ee1b0e25c521fd1d33e1313b"
     },
     "core-server-kit": {
-        "next": "4813ad2b5458ce2b45a43d59f2c2b8df1ae7278f"
+        "next": "e2d46b3c944ced3b1b21811e6e2064ef16df3360"
     },
     "desktop-kit": {
-        "next": "f9f77f3008d8a05bb50db07f64e5ff80154cb3af"
+        "next": "f5bb1948e3b7bc708bc986176f27102af02a4b81"
     },
     "dev-kit": {
-        "next": "05de46f5eb5152ed67a1736acfc6a00831728ee0"
+        "next": "c458d6c3983a15b42b63fde3836df65ae79856f8"
     },
     "editors-kit": {
-        "next": "a5c8f8fb3e73db07d78802fd10383e92b8f78bf5"
+        "next": "00179342672969541b5508ee1e490e3bc2032b76"
     },
     "games-kit": {
-        "next": "7c5fd2e525a9f8eba4c1dbf84a1e143cbd116fb6"
+        "next": "26c4f48cecd16cbd6dc1a95873cf55c1e267bb67"
     },
     "gnome-kit": {
-        "51-prime": "6ec69c9ea20ff49f6bc3be77197162dc1aea4bd2"
+        "51-prime": "5abc9aaf366930574852fcf2b71c4b555a021d97"
     },
     "haskell-kit": {
         "next": "f7e95c0217e16d1e570340304952a2b28fec9ffb"
     },
     "i18n-kit": {
-        "next": "4a2a8dedd6098a64fc0e465aab04e40102fdb18d"
+        "next": "d5329e934898fa62cb37c9671fa3b6509a0213b4"
     },
     "java-kit": {
         "next": "1069411dc5ebac77e2ccf2b4446fada7d776f8f4"
@@ -42,7 +42,7 @@
         "next/5.27-release": "9d3e058730121b8c8bd1e548644b0d1c4b57a812"
     },
     "lang-kit": {
-        "next": "9de9af1df3cae18c31416e6eeb27e59339a56fb3"
+        "next": "cd264e001288b9b4fca2e96048400b80f29e22c2"
     },
     "lisp-scheme-kit": {
         "next": "4bf0c4dd7225633f1f735f9d03b32abdbca97f5c"
@@ -54,13 +54,13 @@
         "next/1.26-prime": "092946b78b07fb961dbc97f68b94d064edf0a7c9"
     },
     "media-kit": {
-        "next": "9a08b4b6e99c2feeb18397e8b1256166a25eb67d"
+        "next": "a061a08e5287bab69ea945141c5f555f3be7a962"
     },
     "ml-lang-kit": {
         "next": "fc676d2fe5fce44cc50f33f2a2b81375b1ed518d"
     },
     "net-kit": {
-        "next": "b20f4bf306ada2e39ef2317f4e5b082406f13b0a"
+        "next": "9db7d01206782ae89f703eb76585f27d498200ba"
     },
     "perl-kit": {
         "next": "279a770a426b17ab6d9b2ed670f2579169948811"
@@ -69,22 +69,22 @@
         "next": "7063af9baee034adb7b442861dfb880dcb70669d"
     },
     "python-modules-kit": {
-        "next": "561ac1288c4463cd1d12f6d5604fbbc648dac1ae"
+        "next": "c66a3b7d9fd0a1e8c59173bca4c4a9b3dd69fbe4"
     },
     "qt-kit": {
         "next-5.15.2-release": "68dc7cf1a6c69283909ae522a2e1127a0a3344b1"
     },
     "ruby-kit": {
-        "next": "69d2a751e7e9481568ed125426a784a4e4480a7e"
+        "next": "d211a645c0c38c783541d050ae8c8ba4a6f19a4c"
     },
     "science-kit": {
         "next": "11d59cfafd6a1defe1ed3e0addf3f5e1287a2323"
     },
     "security-kit": {
-        "next": "d6765f48fb082b6b17df80ba3e2089e8bfb5f957"
+        "next": "b9d71051f9c36628c30565926a0cdb46f8378681"
     },
     "text-kit": {
-        "next": "dd00a93e694bbf6f0c944c5052767961cc637343"
+        "next": "c6ade78598bfbe3e864477baf66801f0fe30a78c"
     },
     "xfce-kit": {
         "next-4.16-release": "c067af58e3c40aa4fe60811ea840f22dd51fe8aa"
