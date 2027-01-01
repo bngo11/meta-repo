@@ -9,16 +9,16 @@
         "next": "eefc612ab448fe3cfb9eb55dd0f88f88abd44a95"
     },
     "core-kit": {
-        "next": "8931fa4b7567d1bccf8218382b89effa8b1ce3b1"
+        "q1_2027": "5cd231693878d806ee8b8166647e070938e5f84e"
     },
     "core-server-kit": {
-        "next": "f5961381c8c4d40619953f6c0e33eafc7fff5ba8"
+        "next": "cd95fb4df1c2c52224d03bf18a8c8a544f160a2a"
     },
     "desktop-kit": {
-        "next": "018e850c789c70697bbfc48cd3300765c96c9fe9"
+        "next": "b0733f7ef2cffec849def788afe64f0f881a2a5b"
     },
     "dev-kit": {
-        "next": "d0f082020de71cda8dbb00ec6693debc36e36d0e"
+        "next": "cb874ca4af2d8cbb81328aa81a67c2ae8be0a6b8"
     },
     "editors-kit": {
         "next": "aba7334e0e6336a2d10a9c60f018e98d3a539e8a"
@@ -69,10 +69,10 @@
         "next": "37e1dbffde92ec9848333d7f05da5e5c1b55eb00"
     },
     "python-modules-kit": {
-        "next": "39c6dfcf6e4cb95d6fa430c47cfa82330feaaaa5"
+        "q1_2027": "56de45780de5dc52b7674b5d4af6a94a167de622"
     },
     "qt-kit": {
-        "next-5.15.2-release": "a0d667935a5c7c77f4cfb4494e0527b2707d4ee4"
+        "next/5.15.2-release": "d492e0d6e763564c79fe124cd6222b9b2999777e"
     },
     "ruby-kit": {
         "next": "7a36f53552b40cd1a50829b138ad3940cea24b90"
@@ -81,10 +81,10 @@
         "next": "6a23e3bee6550aeb7702f5867930a1789e551385"
     },
     "security-kit": {
-        "next": "e4bc59056a71ee6c54fca096cb365279401efd39"
+        "next": "befb6653425c346e875de39dbc98b3f55cc3d83a"
     },
     "text-kit": {
-        "next": "87e87838756d281590b7d6f9bd55920c4fd08167"
+        "next": "e41de4fb50ddae2d7611cd859b9c848770ee155b"
     },
     "xfce-kit": {
         "next-4.16-release": "c067af58e3c40aa4fe60811ea840f22dd51fe8aa"

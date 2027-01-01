@@ -52,7 +52,7 @@
         },
         "core-kit": {
             "stability": {
-                "next": "prime"
+                "q1_2027": "prime"
             },
             "type": "auto"
         },
@@ -172,13 +172,13 @@
         },
         "python-modules-kit": {
             "stability": {
-                "next": "prime"
+                "q1_2027": "prime"
             },
             "type": "auto"
         },
         "qt-kit": {
             "stability": {
-                "next-5.15.2-release": "prime"
+                "next/5.15.2-release": "prime"
             },
             "type": "auto"
         },
@@ -224,7 +224,7 @@
             "next"
         ],
         "core-kit": [
-            "next"
+            "q1_2027"
         ],
         "core-server-kit": [
             "next"
@@ -284,10 +284,10 @@
             "next"
         ],
         "python-modules-kit": [
-            "next"
+            "q1_2027"
         ],
         "qt-kit": [
-            "next-5.15.2-release"
+            "next/5.15.2-release"
         ],
         "ruby-kit": [
             "next"
