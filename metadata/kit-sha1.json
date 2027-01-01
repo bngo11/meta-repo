@@ -60,7 +60,7 @@
         "next": "fc676d2fe5fce44cc50f33f2a2b81375b1ed518d"
     },
     "net-kit": {
-        "next": "4d0886f1892dd4dc2c961ba7e8eb2850eb4d24f9"
+        "next": "6225b9e058e50656eaa2ed26961029e83cd75ebb"
     },
     "perl-kit": {
         "next": "279a770a426b17ab6d9b2ed670f2579169948811"
@@ -69,7 +69,7 @@
         "next": "37e1dbffde92ec9848333d7f05da5e5c1b55eb00"
     },
     "python-modules-kit": {
-        "q1_2027": "2263a81283d3a47c309f2ef9357f34f715c360f4"
+        "q1_2027": "ebde05c711db3dfbe53fe8414abd0cf811f38d69"
     },
     "qt-kit": {
         "next/5.15.2-release": "82a12dbc0d5d57ce2c5eea01b395de4c05d3a211"
