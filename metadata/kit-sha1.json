@@ -1,72 +1,72 @@
 {
     "browser-kit": {
-        "q1_2027": "2dfed0bed844ff21fd259c1eb404d3f7b3887ec7"
+        "q1_2027": "4b11ab3a2a52adb2833e69591950d9d6b1cd360c"
     },
     "core-gl-kit": {
-        "q1_2027": "3a1c2fe6cec994b1fd3953fab5866a1c1cbe6f26"
+        "q1_2027": "db3dfed5384c2919c395b356788e5853c8f63355"
     },
     "core-hw-kit": {
-        "q1_2027": "71fe5be6dcb896339a2ee8740ae2b1990abc1d7e"
+        "q1_2027": "c78efc61fe53d55dfe0df3ed907bf465722a7dc7"
     },
     "core-kit": {
-        "q1_2027": "b593c9ac53864ca1b5662fcd898cd2a0e362b1fe"
+        "q1_2027": "7abff93b4768ee62024e9cec202203d6765c930c"
     },
     "core-server-kit": {
-        "q1_2027": "58ef290b8b2253c087eeb4d602e506a0e353de36"
+        "q1_2027": "98ece6ea4da85a4490bdb23e62334b2346aae1b1"
     },
     "desktop-kit": {
-        "q1_2027": "a54d88e5950bb26f3e082fc32fa34ff4381dadd9"
+        "q1_2027": "3a3a67d44926f8e4787fb42546ac7fb09e570e89"
     },
     "dev-kit": {
-        "q1_2027": "1bc3f547f79dd55c22e87d8b9a009258f6422d38"
+        "q1_2027": "0cf5c23cd6ff1a8b90fe2b835f035f05d05427f5"
     },
     "editors-kit": {
-        "q1_2027": "20742a3381475c989a143116de89ceb8fe789ca3"
+        "q1_2027": "7b7afea522465c3683f2c0b05313b00f821c3674"
     },
     "games-kit": {
-        "q1_2027": "f32024e5728bd5814387f91d4d9d57fe031777af"
+        "q1_2027": "cc1d076ea07e68f608f416952bcc671ed8fb7c9d"
     },
     "gnome-kit": {
         "51-prime": "971e5b14654e2730f6b7286d859c2983bef968b1"
     },
     "haskell-kit": {
-        "q1_2027": "68036841e989c9fc5b348b9c7fd437ad1dc07fd7"
+        "q1_2027": "c905be53c39c94462c55e1db8a1ce26ce49970c6"
     },
     "i18n-kit": {
-        "q1_2027": "4a66dd645877fab0cd4d16d2fc0e45940df010d2"
+        "q1_2027": "cf445707f575c1f9e88462bfa6bb34516bef5d32"
     },
     "java-kit": {
-        "q1_2027": "bc0a8b9626c70c3d16006c9b002a1f3620317368"
+        "q1_2027": "3f555792e4a938f6e99a296507fac7765c9b11db"
     },
     "kde-kit": {
         "next/5.27-release": "fb25343133abf716c714fe1f10ca608174c0e736"
     },
     "lang-kit": {
-        "q1_2027": "09a938c949f18b9be8cd2da16bcd691bdf34125b"
+        "q1_2027": "2e1660f2b9c2218e031950dfedddf6186fe45e27"
     },
     "lisp-scheme-kit": {
-        "q1_2027": "09adfee506400aac93b5a23d6043ff602058bed6"
+        "q1_2027": "ed976dd865e58d5956e1f5f576513517a0029804"
     },
     "llvm-kit": {
-        "q1_2027": "2efc5ce05093bebdfedbe9f422a825c754d01fec"
+        "q1_2027": "a5dd932ce6ef8df3b4b2006addfa1b798e3fb310"
     },
     "mate-kit": {
         "next/1.26-prime": "ccc75009e48a9dfc956108690ae6a85fea100ff8"
     },
     "media-kit": {
-        "q1_2027": "e3412c8032aede1071fa81c027610e9b90059e6e"
+        "q1_2027": "b5fafb1622d0a8a149c9c01af771a727ac21f2a3"
     },
     "ml-lang-kit": {
-        "q1_2027": "6f51695653242c8e8ca9db3dc2eecc6f8db194cc"
+        "q1_2027": "15d9bc8c7d7ae23f6b76477be75a16195e61217e"
     },
     "net-kit": {
-        "q1_2027": "2d9d81e1cb9847b91396772b697eacbb70692993"
+        "q1_2027": "f2442beadd20cafd56dd46c9892b06905e2024b2"
     },
     "perl-kit": {
         "next": "32558c2593d9f5af2510d9d8541ae9bf0b5e0dd5"
     },
     "python-kit": {
-        "q1_2027": "a90a110c97411b7f4d867eeed35aac0f20626f44"
+        "q1_2027": "7cac8d3a43015d277fd9befabb0f9f7d51d0e262"
     },
     "python-modules-kit": {
         "q1_2027": "1e91d937759e433b9fed8ed691313cf26c7cac93"
@@ -75,16 +75,16 @@
         "next/5.15.2-release": "2e03dd20f2450397abed820bfef26e8c53bfbcb3"
     },
     "ruby-kit": {
-        "q1_2027": "f9351cfe78e49aeddd855b690e0a4c09ed1772f7"
+        "q1_2027": "98c8fc5963c0e8b8c89da914236dc9ae10e6d37b"
     },
     "science-kit": {
-        "q1_2027": "dc6b8bc4b9f364e333a359dc88172dedf2e7d0f4"
+        "q1_2027": "41471f614f593ce6730e427d4ee6d759c0f9a4f5"
     },
     "security-kit": {
-        "q1_2027": "a5fff544e19b5973bcaa18ccfaa6245a1a738346"
+        "q1_2027": "83ccb233ea5336187457fee4bc6a7ce8b4deb654"
     },
     "text-kit": {
-        "q1_2027": "23bc86d035e469112a19502ff6328c22b8f2abd1"
+        "q1_2027": "1c4f91edd17d31d30c9d0527f4eb7451e6beb0d8"
     },
     "xfce-kit": {
         "next-4.16-release": "eeabc5600e59c4b3defb58f0c18aebbf20d45872"
