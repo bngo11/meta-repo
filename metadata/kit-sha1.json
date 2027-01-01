@@ -9,7 +9,7 @@
         "next": "eefc612ab448fe3cfb9eb55dd0f88f88abd44a95"
     },
     "core-kit": {
-        "q1_2027": "5cd231693878d806ee8b8166647e070938e5f84e"
+        "next": "ddd5d2c23c57ae4eb22cc18956fb2e97d9b0da75"
     },
     "core-server-kit": {
         "next": "cd95fb4df1c2c52224d03bf18a8c8a544f160a2a"
@@ -60,7 +60,7 @@
         "next": "fc676d2fe5fce44cc50f33f2a2b81375b1ed518d"
     },
     "net-kit": {
-        "next": "4d0886f1892dd4dc2c961ba7e8eb2850eb4d24f9"
+        "next": "01a6a99585ce574ece84f658a63c5a04d6afc9f7"
     },
     "perl-kit": {
         "next": "279a770a426b17ab6d9b2ed670f2579169948811"
@@ -69,10 +69,10 @@
         "next": "37e1dbffde92ec9848333d7f05da5e5c1b55eb00"
     },
     "python-modules-kit": {
-        "q1_2027": "56de45780de5dc52b7674b5d4af6a94a167de622"
+        "next": "fb9bae4742cfab12c306a253feb1dae4b8c2f5e4"
     },
     "qt-kit": {
-        "next/5.15.2-release": "d492e0d6e763564c79fe124cd6222b9b2999777e"
+        "next-5.15.2-release": "f7328d878ed1a9c4e6bfa50df03646101729f889"
     },
     "ruby-kit": {
         "next": "7a36f53552b40cd1a50829b138ad3940cea24b90"
