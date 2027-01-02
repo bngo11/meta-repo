@@ -18,7 +18,7 @@
         "next": "e1649ed7b5930e05e1152835a646e6d36e8829ac"
     },
     "dev-kit": {
-        "next": "341071d39c065d19d4075c594fe8aa9b316f39db"
+        "next": "51659542a2f591bdce73ed1e3e5d2d74a371c83a"
     },
     "editors-kit": {
         "next": "f682c2f25abab1235dc9a3ffe389699cdfcfe3e4"
@@ -27,7 +27,7 @@
         "next": "98f82b7116056a8c9441c00251f78e93ad6249da"
     },
     "gnome-kit": {
-        "51-prime": "81d948b1f0fc716b62b13d7cd85a24863b03148e"
+        "51-prime": "d7b0b46bd2debc19928b26f3a2177be9db7f52b7"
     },
     "haskell-kit": {
         "next": "35e431dafb0a82a0e1418627661bf1b306f38c9c"
@@ -39,7 +39,7 @@
         "next": "56d3a7b8c870e5f0b3e5589ea486f1c472cafbeb"
     },
     "kde-kit": {
-        "next/5.27-release": "bee0cd9c7f29d772d20eb0826f9fdc3fcdb1e3a7"
+        "next/5.27-release": "d25672acbbba1661ae5f428d16d59c351cd31517"
     },
     "lang-kit": {
         "next": "02b5d6710d5ea0337a86d9047abbfe72dfe7dd5b"
@@ -51,7 +51,7 @@
         "next": "cfc7f4f9b3636e5788c4d5b7c5c1b7d47b2eb340"
     },
     "mate-kit": {
-        "next/1.26-prime": "804b25e27de1f17ab25e5e997d57ea81902f7e1f"
+        "next/1.26-prime": "7be12671166c0e121ab601cc9c474f72dda027ab"
     },
     "media-kit": {
         "next": "c2f408c64c1cbc4f3bfb342085fb182c200cfbb1"
@@ -63,7 +63,7 @@
         "next": "bb3ab8311d83b06ad692acb098966491795be529"
     },
     "perl-kit": {
-        "next": "0c759c26f6ddcb422edb430584ea1eea6e18c48a"
+        "next": "64f2d6e7273b6cde0e9630524e68722ab5da3063"
     },
     "python-kit": {
         "next": "bbd7ec6971cd65f1d4ee6055843c7b4675950d4f"
@@ -87,6 +87,6 @@
         "next": "3857cbd09f859dd9b75757185886f725577f2d24"
     },
     "xfce-kit": {
-        "next-4.16-release": "2f6bbba8f35e9ad189fd7830dcf2425e5b8d7daf"
+        "next-4.16-release": "9643dc7120aeb3d7b3d30bcb8c31564019a67741"
     }
 }
