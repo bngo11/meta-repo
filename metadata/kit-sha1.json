@@ -1,92 +1,92 @@
 {
     "browser-kit": {
-        "next": "25b926741bcd35e4645e18390d05fd8f3f33b752"
+        "next": "1c863243d34fab8316cf6da0436447d66b08933e"
     },
     "core-gl-kit": {
-        "next": "50fe84018b08c27e11aed2c0b04d1a806f54f2d9"
+        "next": "43b7f176028bf3504eb535f63a46fe5c31cb7a2b"
     },
     "core-hw-kit": {
         "next": "d26ddce81a2d7dc8e8baae690b153250183f5c1b"
     },
     "core-kit": {
-        "next": "2d3707658d34330110d54085b3e3a5dd15f3ff66"
+        "next": "7919754001dbea5da5598892f16205c2481f9aa3"
     },
     "core-server-kit": {
-        "next": "b582f8599c1cebd9f90184e2e765d2e9be1e3161"
+        "next": "1ea71b607872b8d8b22033137f3d154760ce32b5"
     },
     "desktop-kit": {
-        "next": "e1649ed7b5930e05e1152835a646e6d36e8829ac"
+        "next": "4717958bc8b8de4c3c7db89b6544d12f7107e1b8"
     },
     "dev-kit": {
-        "next": "d7d6cd4f57b6720691b77339dce855ca10a1569c"
+        "next": "89ec2cbd3e7651fbb5c31a9b2625cfaa9520a251"
     },
     "editors-kit": {
-        "next": "f682c2f25abab1235dc9a3ffe389699cdfcfe3e4"
+        "next": "df8379f09fd6f17b7c2889364c6d7e9aa78c3e62"
     },
     "games-kit": {
-        "next": "98f82b7116056a8c9441c00251f78e93ad6249da"
+        "next": "b1c7051fdcafad907b2c22d50ce990da43068fa6"
     },
     "gnome-kit": {
-        "51-prime": "662dac9c3f18b4230a660d30d824e57d318d2586"
+        "51-prime": "6e497a0e3f09eff860bb93661d2f854b36c54406"
     },
     "haskell-kit": {
         "next": "35e431dafb0a82a0e1418627661bf1b306f38c9c"
     },
     "i18n-kit": {
-        "next": "4c74e3f1e804c32135826168c963b489f0726793"
+        "next": "5675596f48f8292256bf099439bc162159bd5fb9"
     },
     "java-kit": {
         "next": "56d3a7b8c870e5f0b3e5589ea486f1c472cafbeb"
     },
     "kde-kit": {
-        "next/5.27-release": "84cb2a60d3ab909e7f2e88ac626f7683294cd8e3"
+        "next/5.27-release": "2f749902d26053c26075a4f414f7475f69608149"
     },
     "lang-kit": {
-        "next": "02b5d6710d5ea0337a86d9047abbfe72dfe7dd5b"
+        "next": "d18b64952c421a87637a5048a8624ce3e6a1515c"
     },
     "lisp-scheme-kit": {
         "next": "e2875f0c1d8fec751987ae6deccb525d6113ed19"
     },
     "llvm-kit": {
-        "next": "cfc7f4f9b3636e5788c4d5b7c5c1b7d47b2eb340"
+        "next": "a905afed10b91aec66da1f6167d98924944d125d"
     },
     "mate-kit": {
-        "next/1.26-prime": "f4884c420c03bcadcf66c9c384d6046892a94fd1"
+        "next/1.26-prime": "236f9a840c6b958cfb3f1dcacfe040d372df40c0"
     },
     "media-kit": {
-        "next": "c2f408c64c1cbc4f3bfb342085fb182c200cfbb1"
+        "next": "6021270b33c7e8de052fc182e9d3b5c160a5e036"
     },
     "ml-lang-kit": {
         "next": "386ec1335f8ebe4881d8803e6afac651ac15fc04"
     },
     "net-kit": {
-        "next": "bb3ab8311d83b06ad692acb098966491795be529"
+        "next": "e4f82d33935fb273b81199819ba36d12ed42ff23"
     },
     "perl-kit": {
-        "next": "c701796c64429f85c0344edc95ccf0d3f87cae5b"
+        "next": "0f9d5fb0edc1c45bf5175f28eeb5404e679a93de"
     },
     "python-kit": {
         "next": "bbd7ec6971cd65f1d4ee6055843c7b4675950d4f"
     },
     "python-modules-kit": {
-        "next": "7a4e80c05550fdb339daba39a8be256470fb5d77"
+        "next": "ef12e170f0aa0e55b21dd340ce7ecc901f309987"
     },
     "qt-kit": {
-        "next-5.15.2-release": "e12048fe0bb670b490cbb698b04e3886c85ca3ec"
+        "next-5.15.2-release": "196d69db43395e91abe3a4c43522576ba2827be7"
     },
     "ruby-kit": {
         "next": "60d9b8a3d71ad3f10565b4c5a2e33bd7aca04b1e"
     },
     "science-kit": {
-        "next": "158f3bce00922c80b66d255f392b1d20fa5e6edd"
+        "next": "7b485b72b3e499f1e297ae69744d1fc04d69cbc1"
     },
     "security-kit": {
-        "next": "3f1b9eeb142cd22435f1a2d48668d7c5ff9fb5a7"
+        "next": "bb3065118eb578494d9c9310cefa332d4e801dbd"
     },
     "text-kit": {
-        "next": "3857cbd09f859dd9b75757185886f725577f2d24"
+        "next": "ab4cc9d47c9139be7046a824a53e2f4d30d12bcc"
     },
     "xfce-kit": {
-        "next-4.16-release": "be9a68921ebd73f18b61dbecc0b6e15597ec47ce"
+        "next-4.16-release": "1a2a539fb5ee8a6bb120a932f6199372a5b5f559"
     }
 }
