@@ -3,7 +3,7 @@
         "q1_2027": "39c65cdfe5a9dfdb3e47f107cbe2b48b5688843a"
     },
     "core-gl-kit": {
-        "q1_2027": "4912d0e0476f57d06ef0c931332b5dca09069b16"
+        "q1_2027": "0d1056888a169c2980a12d7b5a5fbc30f00ecc59"
     },
     "core-hw-kit": {
         "q1_2027": "f439fc7e2d4fd2ed848e64a493f079a94ce54fac"
@@ -15,10 +15,10 @@
         "q1_2027": "d8ad893247b8b17bebb5f9fe603f08b79165c42f"
     },
     "desktop-kit": {
-        "q1_2027": "9df6ee32bdea1fe6a7a3d6f1c26b1ab45f9f6bad"
+        "q1_2027": "5c76dd2aac2d21db4340842fa281accbc7eef4cd"
     },
     "dev-kit": {
-        "q1_2027": "143f2cc877dd9784b4d7610765c7459ee2344ec4"
+        "q1_2027": "df5da36c70625cb7dde31188661c9b7681f3e4f2"
     },
     "editors-kit": {
         "q1_2027": "8b41cee1a934465e27f5315a68fd385febced98c"
@@ -27,7 +27,7 @@
         "q1_2027": "c4fcf4173a74bd0e634be83982645a9aa79e2504"
     },
     "gnome-kit": {
-        "51-prime": "1cf263858b6c5c775f40bc42a2013c935dfc72fb"
+        "51-prime": "12e975d7794484f3d67aef5480247ad7d87ed837"
     },
     "haskell-kit": {
         "q1_2027": "68036841e989c9fc5b348b9c7fd437ad1dc07fd7"
@@ -39,7 +39,7 @@
         "q1_2027": "f1ba435170bce3ce45d5204455e655def062c976"
     },
     "kde-kit": {
-        "next/5.27-release": "a4fb6e26b719a24a7f4eb071cf7bfa1ab029a1c2"
+        "next/5.27-release": "4495a49c360948d8f4af8ec146972193f9eb6a7d"
     },
     "lang-kit": {
         "q1_2027": "19ee64a1542f584340d37c5863904bcb618c7c93"
@@ -51,7 +51,7 @@
         "q1_2027": "a939e437f87b2878c5b3cc10034e7667fc753b50"
     },
     "mate-kit": {
-        "next/1.26-prime": "78e951434df3463722e5489a4dcd5235225b2b7a"
+        "next/1.26-prime": "c76d14f0ce54339d7d87f7d309656c061e70eec6"
     },
     "media-kit": {
         "q1_2027": "4ca3c344ff85debafe2743a29d1f608567e9caa0"
@@ -63,7 +63,7 @@
         "q1_2027": "8bb5724854f6cc09afb45a7f8e78d2a499872679"
     },
     "perl-kit": {
-        "next": "a22e3821d0b980cb7780d600b3d2bdfd0b8fb9a9"
+        "next": "a991ed08026f3f030d198f1c325493f3fbbd183d"
     },
     "python-kit": {
         "q1_2027": "0986de70b9bfc6cc60bc725177f846e7dbf8cb61"
@@ -87,6 +87,6 @@
         "q1_2027": "6f73db6457e86718fd500148de7fedbac6dde45e"
     },
     "xfce-kit": {
-        "next-4.16-release": "b9097196d59e801b26895c9f7eb0a7162dc8a90d"
+        "next-4.16-release": "02124d1af438c9b68e70c8a26dde2fe745a2edff"
     }
 }
